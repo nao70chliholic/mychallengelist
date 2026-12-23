@@ -239,6 +239,33 @@
             transform: translateY(-2px);
         }
 
+        /* --- じんぐり（jyngly.com のロゴと色に合わせる） --- */
+        .jyngly-tile {
+            width: 100%;
+            height: 100%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 20px;
+            background: radial-gradient(circle at 88% 108%, #e3ede4 0 42%, transparent 42.5%), #faf9f5;
+            color: #26342f;
+            font-family: -apple-system, BlinkMacSystemFont, "Hiragino Kaku Gothic ProN", "Hiragino Sans", "Yu Gothic", Meiryo, sans-serif;
+        }
+        .jyngly-mark { position: relative; flex-shrink: 0; width: 72px; height: 72px; background: #ffd84d; border-radius: 22px; transform: rotate(-11deg); }
+        .jyngly-mark::before { content: ""; position: absolute; inset: 18px 12px 14px 20px; border: 6px solid #23694d; border-radius: 50%; }
+        .jyngly-mark::after { content: ""; position: absolute; width: 18px; height: 18px; background: #23694d; border-radius: 50%; right: -4px; top: 8px; }
+        .jyngly-word { font-size: 40px; font-weight: 800; letter-spacing: 0.04em; line-height: 1; white-space: nowrap; }
+        .jyngly-word small { display: block; margin-top: 11px; font-size: 14px; letter-spacing: 0.25em; font-weight: 700; color: #606d65; }
+        .btn-link.jyngly-btn { background-color: #23694d; }
+        .btn-link.jyngly-btn:hover { background-color: #184d3a; }
+
+        /* --- 強みを企画に（tsuyomi.jyngly.com の色に合わせる） --- */
+        .tsuyomi-tile { width: 100%; height: 100%; display: flex; flex-direction: column; justify-content: center; gap: 18px; padding: 28px; background: #064e43; color: #fff; }
+        .tsuyomi-copy { font-size: 1.45rem; font-weight: 700; line-height: 1.6; }
+        .tsuyomi-name { align-self: flex-start; padding: 4px 14px; background: #ffe600; color: #182929; font-weight: 700; font-size: 0.9rem; }
+        .btn-link.tsuyomi-btn { background-color: #064e43; }
+        .btn-link.tsuyomi-btn:hover { background-color: #182929; }
+
         /* --- リコメンドグリッド (Simple & Clean) --- */
         .grid-wrapper {
             display: grid;
@@ -401,6 +428,11 @@
             .quote-text { font-size: 1.2rem; }
             .hero-grid { grid-template-columns: 1fr; gap: 20px; }
             .now-challenging { padding: 25px; }
+            .tsuyomi-tile { padding: 20px; gap: 12px; }
+            .tsuyomi-copy { font-size: 1.2rem; }
+            .jyngly-tile { gap: 14px; }
+            .jyngly-mark { zoom: 0.8; }
+            .jyngly-word { font-size: 32px; }
             .hero-img-wrap { height: 200px; }
             .hero-img-wrap.banner, .hero-img-wrap.logo { min-height: 0; width: 100%; }
         }
@@ -449,12 +481,28 @@
                 </div>
                 <div class="hero-grid">
                     <div class="hero-img-wrap banner">
-                        <div class="img-placeholder">JYNGLY</div>
+                        <div class="tsuyomi-tile">
+                            <span class="tsuyomi-copy">あなたの「当たり前」を<br>誰かに届く企画へ</span>
+                            <span class="tsuyomi-name">強みを企画に</span>
+                        </div>
+                    </div>
+                    <div class="hero-content">
+                        <h3>「強みを企画に」<br>人生の軸を一緒につくる</h3>
+                        <p>みんなに受けてもらって、それぞれの人生の軸をつくりたい。2027年1月から、あでぃさんと二人で始める個別プログラムです。話しながら強みを見つけて、最初に試す企画を1つ決めます。</p>
+                        <a href="https://tsuyomi.jyngly.com/" target="_blank" rel="noopener" class="btn-link tsuyomi-btn">どんなプログラム？ →</a>
+                    </div>
+                </div>
+                <div class="hero-grid">
+                    <div class="hero-img-wrap banner">
+                        <div class="jyngly-tile" role="img" aria-label="じんぐり ロゴ">
+                            <span class="jyngly-mark"></span>
+                            <span class="jyngly-word">じんぐり<small>JYNGLY</small></span>
+                        </div>
                     </div>
                     <div class="hero-content">
                         <h3>「じんぐり」<br>自分の旗を立てる</h3>
                         <p>お菓子の商品開発を20年以上やってきました。いまは屋号「じんぐり」で、まだ言葉にならない思いを動ける企画にする仕事をしています。業界を越えて、どこまでいけるか挑戦中です。</p>
-                        <a href="https://jyngly.com/" target="_blank" rel="noopener" class="btn-link">じんぐりを見る →</a>
+                        <a href="https://jyngly.com/" target="_blank" rel="noopener" class="btn-link jyngly-btn">じんぐりを見る →</a>
                     </div>
                 </div>
             </div>
