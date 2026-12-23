@@ -285,6 +285,9 @@
             font-size: 1rem;
         }
         
+        .source-img { aspect-ratio: 2 / 1; display: flex; align-items: center; justify-content: center; }
+        .source-img svg { width: 72px; height: 72px; fill: none; stroke: var(--text-main); stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; }
+
         .category-tag {
             position: absolute;
             top: 10px;
@@ -559,62 +562,73 @@
             </div>
 
             <div class="grid-wrapper">
-                
                 <div class="item-card">
-                    <div class="item-img">
+                    <div class="item-img source-img" style="background:#FFF3C4;">
                         <span class="category-tag">BOOK</span>
-                        <div class="img-placeholder">BOOK</div>
+                        <svg viewBox="0 0 64 64" aria-hidden="true"><path d="M32 18c-6-5-14-6-22-5v34c8-1 16 0 22 5 6-5 14-6 22-5V13c-8-1-16 0-22 5zM32 18v34"/></svg>
                     </div>
                     <div class="item-body">
-                        <h3 class="item-title">本（学びのタネ）</h3>
-                        <p class="item-text">物語・思想・ビジネス書。“未来のヒント”をくれる言葉たち。その時の心の状態で、届き方が変わるのが好き。</p>
+                        <h3 class="item-title">『人生後半の戦略書』</h3>
+                        <p class="item-text">今年読んだ1冊です。「10年後、仕事の成果とは別に、どんな人生を送っていたら幸せだろう？」という問いを持ち帰りました。</p>
                     </div>
                 </div>
-
                 <div class="item-card">
-                    <div class="item-img">
-                        <span class="category-tag">OSHI</span>
-                        <div class="img-placeholder">OSHI</div>
-                    </div>
-                    <div class="item-body">
-                        <h3 class="item-title">推し（心のビタミン）</h3>
-                        <p class="item-text">CNP、キャラクター、コミュニティの仲間たち。“好き”が背中を押してくれる瞬間こそ、挑戦のエネルギー。</p>
-                    </div>
-                </div>
-
-                <div class="item-card">
-                    <div class="item-img">
-                        <span class="category-tag">INSPIRATION</span>
-                        <div class="img-placeholder">INSPIRATION</div>
-                    </div>
-                    <div class="item-body">
-                        <h3 class="item-title">インスピレーション（ひらめきの風）</h3>
-                        <p class="item-text">人との対話、旅、自然、アート、食べもの。心が動いた瞬間を大切にして、次の挑戦の種に変えていく。</p>
-                    </div>
-                </div>
-
-                <div class="item-card">
-                    <div class="item-img">
+                    <div class="item-img source-img" style="background:#D9F3EB;">
                         <span class="category-tag">WORDS</span>
-                        <div class="img-placeholder">WORDS</div>
+                        <svg viewBox="0 0 64 64" aria-hidden="true"><path d="M10 14h44v28H30L18 52V42h-8zM20 24h24M20 32h15"/></svg>
                     </div>
                     <div class="item-body">
-                        <h3 class="item-title">ことば（整える時間）</h3>
-                        <p class="item-text">語る・聴く・書く。ことばを通して、自分の感情や思考を整理する習慣。“伝える”は私のライフワーク。</p>
+                        <h3 class="item-title">父の言葉「前人未到」</h3>
+                        <p class="item-text">父が繰り返し言っていた言葉です。できそうだからやるより、できないかもしれないけどやってみる。そのほうが、チャレンジとしては楽しいです。</p>
                     </div>
                 </div>
-
-                <div class="item-card promo-card">
-                    <div class="item-img">
-                        <span class="category-tag" style="background:#2C7A66; color:#fff;">CREATE</span>
-                        <div class="img-placeholder">CREATE</div>
+                <div class="item-card">
+                    <div class="item-img source-img" style="background:#FFE3D3;">
+                        <span class="category-tag">PLACE</span>
+                        <svg viewBox="0 0 64 64" aria-hidden="true"><path d="M22 40h20l-3 14H25zM32 40V28"/><circle cx="32" cy="18" r="10"/></svg>
                     </div>
                     <div class="item-body">
-                        <h3 class="item-title">つくること（創造の原点）</h3>
-                        <p class="item-text">お菓子・コミュニティ・企画・世界観づくり。“ゼロから何かが生まれる瞬間”が、いつでも心を動かしてくれる。</p>
+                        <h3 class="item-title">東京おもちゃ美術館</h3>
+                        <p class="item-text">けん玉がまったくできなかった私が、ここで出会った「筒けん」では何度もキャッチできました。うれしくて、その場で買って帰りました。</p>
                     </div>
                 </div>
-
+                <div class="item-card">
+                    <div class="item-img source-img" style="background:#FFE0E6;">
+                        <span class="category-tag">OSHI</span>
+                        <svg viewBox="0 0 64 64" aria-hidden="true"><path d="M32 52S10 39 10 24a11 11 0 0 1 22-4 11 11 0 0 1 22 4c0 15-22 28-22 28z"/></svg>
+                    </div>
+                    <div class="item-body">
+                        <h3 class="item-title">CNP</h3>
+                        <p class="item-text">挑戦する人と、それを応援する人が自然につながる場所です。誰かの一歩を支えることにも意味がある。そう感じるようになったのは、CNPの活動の中でした。</p>
+                        <a class="link-chip" href="https://nao70chliholic.github.io/cnp_community/" target="_blank" rel="noopener">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M9 15l6-6M11 9h6v6" stroke-linecap="round" stroke-linejoin="round"/>
+                                <path d="M12 5H7a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-5" stroke-linecap="round"/>
+                            </svg>
+                            なおなお × CNP
+                        </a>
+                    </div>
+                </div>
+                <div class="item-card">
+                    <div class="item-img source-img" style="background:#E4EDFB;">
+                        <span class="category-tag">TASTE</span>
+                        <svg viewBox="0 0 64 64" aria-hidden="true"><path d="M8 32h48c0 12-9 20-24 20S8 44 8 32zM22 24c-4-5 4-7 0-13M32 24c-4-5 4-7 0-13M42 24c-4-5 4-7 0-13"/></svg>
+                    </div>
+                    <div class="item-body">
+                        <h3 class="item-title">「とりあえず食べてみて」</h3>
+                        <p class="item-text">食べてみたら、おいしいって分かる。お菓子だけじゃなく、人と何かを始めるときも、まず一緒にやってみたいほうです。</p>
+                    </div>
+                </div>
+                <div class="item-card">
+                    <div class="item-img source-img" style="background:#ECE6F8;">
+                        <span class="category-tag">PEOPLE</span>
+                        <svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="20" r="8"/><circle cx="13" cy="27" r="6"/><circle cx="51" cy="27" r="6"/><path d="M18 52c0-11 6-17 14-17s14 6 14 17M4 50c0-8 4-13 10-13M60 50c0-8-4-13-10-13"/></svg>
+                    </div>
+                    <div class="item-body">
+                        <h3 class="item-title">チャレンジャーズの仲間</h3>
+                        <p class="item-text">チャレンジャーズじゃなかったら生まれてなかった挑戦が、どれだけ生まれたか。私が見ていたいのは、そこです。</p>
+                    </div>
+                </div>
             </div>
         </section>
 
