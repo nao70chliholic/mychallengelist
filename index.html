@@ -399,6 +399,7 @@
             .hero-grid { grid-template-columns: 1fr; gap: 20px; }
             .now-challenging { padding: 25px; }
             .hero-img-wrap { height: 200px; }
+            .hero-img-wrap.banner, .hero-img-wrap.logo { min-height: 0; width: 100%; }
         }
     </style>
 </head>
@@ -438,19 +439,19 @@
                         <img class="logo-img" src="assets/challengers-logo.png" alt="チャレンジャーズ ロゴ">
                     </div>
                     <div class="hero-content">
-                        <h3>「チャレンジャーズ」<br>コミュニティ運営強化</h3>
-                        <p>メンバー全員が主役になれる場所へ。今月は新しいイベント形式を実験中です！みんなで「一歩」を踏み出す空気をデザインしています。</p>
+                        <h3>「チャレンジャーズ」<br>やってみたいを試せる場づくり</h3>
+                        <p>管理人をしているコミュニティです。12月は、8人がそれぞれのSNSで自分の経験を話す「チャレンジセミナー」を企画しました。来年も続けます。</p>
                         <a href="https://lit.link/challengerscommunity" target="_blank" class="btn-link">コミュニティを覗く →</a>
                     </div>
                 </div>
                 <div class="hero-grid">
                     <div class="hero-img-wrap banner">
-                        <img src="assets/mirais-hero.png" alt="MIRAIS">
+                        <div class="img-placeholder">JYNGLY</div>
                     </div>
                     <div class="hero-content">
-                        <h3>「MIRAIS」<br>コミュニティ文化形成</h3>
-                        <p>副代表として、“GIVEが循環するコミュニティの未来づくり”に挑戦中。立ち止まった人が、また前を向ける空気と仕組みをデザインしています。</p>
-                        <a href="https://www.ikukyu-mirais.com/" target="_blank" rel="noopener" class="btn-link">MIRAISについて →</a>
+                        <h3>「じんぐり」<br>自分の旗を立てる</h3>
+                        <p>お菓子の商品開発を20年以上やってきました。いまは屋号「じんぐり」で、まだ言葉にならない思いを動ける企画にする仕事をしています。業界を越えて、どこまでいけるか挑戦中です。</p>
+                        <a href="https://jyngly.com/" target="_blank" rel="noopener" class="btn-link">じんぐりを見る →</a>
                     </div>
                 </div>
             </div>
@@ -458,23 +459,30 @@
             <div class="grid-wrapper">
                 <div class="item-card">
                     <div class="item-img">
-                        <span class="category-tag">PROJECT</span>
-                        <img src="assets/log-house.jpg" alt="ログハウス">
+                        <span class="category-tag">VOICE</span>
+                        <div class="img-placeholder">モノづくりのいろは</div>
                     </div>
                     <div class="item-body">
-                        <h3 class="item-title">海の見えるログハウス</h3>
-                        <p class="item-text">2029年までに海の見えるログハウスで、ソファに寝転びパソコンを叩きながら「自由だ！」と叫ぶ生活を実現する。</p>
+                        <h3 class="item-title">音声配信「モノづくりのいろは」</h3>
+                        <p class="item-text">商品開発の現場で考えてきたことを、stand.fmで話しています。「高くなります」は結論なのか。おいしさは口に入れる前から始まっているのか。そんな話です。</p>
+                        <a class="link-chip" href="https://stand.fm/channels/616d5bf5afa93b18fc2ebfd4" target="_blank" rel="noopener">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M9 15l6-6M11 9h6v6" stroke-linecap="round" stroke-linejoin="round"/>
+                                <path d="M12 5H7a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-5" stroke-linecap="round"/>
+                            </svg>
+                            stand.fmで聴く
+                        </a>
                     </div>
                 </div>
                 <div class="item-card">
                     <div class="item-img">
-                        <span class="category-tag">PRODUCT</span>
-                        <img src="assets/sawarutech.png" alt="さわるTECH">
+                        <span class="category-tag">COMMUNITY</span>
+                        <img src="assets/cnp.png" alt="CNP" loading="lazy">
                     </div>
                     <div class="item-body">
-                        <h3 class="item-title">さわるTECH（新感覚サブスク玩具サービス）</h3>
-                        <p class="item-text">日本e-Learning大賞 & AES Global Award ダブル最優秀賞受賞！もっと多くの子どもたちに“触れる学びの面白さ”を届けるため、認知拡大に挑戦中。</p>
-                        <a class="link-chip" href="https://sawarutech.com/" target="_blank" rel="noopener">
+                        <h3 class="item-title">CNP（クリプトニンジャパートナーズ）</h3>
+                        <p class="item-text">キャラクターを好きになる入口を増やしたくて、ぬいぐるみの発信や新しい企画に挑戦中。</p>
+                        <a class="link-chip" href="https://www.cryptoninja-partners.xyz/" target="_blank" rel="noopener">
                             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
                                 <path d="M9 15l6-6M11 9h6v6" stroke-linecap="round" stroke-linejoin="round"/>
                                 <path d="M12 5H7a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-5" stroke-linecap="round"/>
@@ -485,13 +493,52 @@
                 </div>
                 <div class="item-card">
                     <div class="item-img">
-                        <span class="category-tag">COMMUNITY</span>
-                        <img src="assets/cnp.png" alt="CNP">
+                        <span class="category-tag">DREAM</span>
+                        <img src="assets/log-house.jpg" alt="ログハウス" loading="lazy">
                     </div>
                     <div class="item-body">
-                        <h3 class="item-title">「CNP（クリプトニンジャパートナーズ）」</h3>
-                        <p class="item-text">CNPの世界観とコミュニティの力を、もっと多くの人へ。“機会・役割・仲間を自分でつくれる”文化を広げるための発信と企画に挑戦中。</p>
-                        <a class="link-chip" href="https://www.cryptoninja-partners.xyz/" target="_blank" rel="noopener">
+                        <h3 class="item-title">海の見えるログハウス</h3>
+                        <p class="item-text">2029年までに、海の見えるログハウスのソファに寝転び、パソコンを叩きながら「自由だ！」と叫ぶ。いきなり買うのではなく、海辺で過ごす時間をつくるところから始めています。</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <hr style="border: 0; border-top: 1px dashed #ddd; margin: 60px 0;">
+
+        <section>
+            <div class="section-header">
+                <h2 class="section-title">Challenge Log</h2>
+                <div class="section-sub">やってみた、これまでのこと</div>
+            </div>
+
+            <div class="grid-wrapper">
+                <div class="item-card">
+                    <div class="item-img">
+                        <span class="category-tag">2026</span>
+                        <img src="assets/mirais-ehon-luna.png" alt="絵本を読むベイビールナ" loading="lazy" style="object-fit:contain; background:#FFF6F7; padding:10px;">
+                    </div>
+                    <div class="item-body">
+                        <h3 class="item-title">MIRAISえほん</h3>
+                        <p class="item-text">「こんな絵本をつくりたい」と言い出して、仲間と1冊の絵本をつくりました。クラウドファンディング（実行者：育休コミュニティMIRAIS）には199名が参加。2026年12月に完成し、お披露目会をひらきました。</p>
+                        <a class="link-chip" href="https://mirais-ehon-lp.vercel.app/" target="_blank" rel="noopener">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M9 15l6-6M11 9h6v6" stroke-linecap="round" stroke-linejoin="round"/>
+                                <path d="M12 5H7a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-5" stroke-linecap="round"/>
+                            </svg>
+                            絵本のページへ
+                        </a>
+                    </div>
+                </div>
+                <div class="item-card">
+                    <div class="item-img">
+                        <span class="category-tag">2025</span>
+                        <img src="assets/sawarutech.png" alt="さわるTECH" loading="lazy">
+                    </div>
+                    <div class="item-body">
+                        <h3 class="item-title">さわるTECH（サブスク玩具サービス）</h3>
+                        <p class="item-text">育休コミュニティMIRAISのプロジェクトとして、開発に協力しました。個人としても、最初の申し込みを盛り上げるところに参加しています。日本e-Learning大賞とAES Global Awardで最優秀賞を受賞したプロジェクトです。</p>
+                        <a class="link-chip" href="https://sawarutech.com/" target="_blank" rel="noopener">
                             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
                                 <path d="M9 15l6-6M11 9h6v6" stroke-linecap="round" stroke-linejoin="round"/>
                                 <path d="M12 5H7a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-5" stroke-linecap="round"/>
@@ -588,7 +635,8 @@
         <div class="container">
             <div class="footer-nav">
                 <a href="https://nao70chliholic.github.io/myprofile_nao70/" target="_blank" rel="noopener">Profile</a>
-                <a href="https://x.com/nao70chiliholic" target="_blank" rel="noopener">Twitter</a>
+                <a href="https://naonao70.substack.com/" target="_blank" rel="noopener">Substack</a>
+                <a href="https://x.com/nao70chiliholic" target="_blank" rel="noopener">X</a>
                 <a href="https://www.instagram.com/nao70happyvirus/" target="_blank" rel="noopener">Instagram</a>
             </div>
             <p>&copy; Naonao All Rights Reserved.</p>
